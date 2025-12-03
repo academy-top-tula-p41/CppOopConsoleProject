@@ -1,6 +1,7 @@
 #pragma once
 #include <Windows.h>
 #include <string>
+#include <conio.h>
 
 struct Position
 {
@@ -58,6 +59,6 @@ public:
 	void Foreground(Colors color);
 	void Background(Colors color);
 
-	void Rectangle(Position position, Size size);
+	void Rectangle(Position position, Size size, Colors backColor);
 };
 

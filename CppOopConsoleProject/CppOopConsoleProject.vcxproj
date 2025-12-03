@@ -125,9 +125,11 @@
   <ItemGroup>
     <ClCompile Include="Console.cpp" />
     <ClCompile Include="CppOopConsoleProject.cpp" />
+    <ClCompile Include="WindowConsole.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Console.h" />
+    <ClInclude Include="WindowConsole.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
