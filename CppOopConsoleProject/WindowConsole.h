@@ -56,9 +56,17 @@ protected:
 	std::string title{ "" };
 
 	bool isShow{};
+	bool isModifed{ true };
+	bool isShadow{};
 
 	CHAR_INFO* bufferSaved;
+	CHAR_INFO* bufferShadowSaved;
 	CHAR_INFO* bufferWindow;
+
+	void BufferWindowCreate();
+
+	int borderSingle[11]{ 218, 194, 191, 195, 197, 180, 192, 193, 217, 196, 179 };
+	int borderDouble[11]{ 201, 203, 187, 204, 206, 185, 200, 202, 188, 205, 186 };
 
 public:
 	WindowConsole(Console* console);
@@ -80,9 +88,10 @@ public:
 	std::string& Title();
 
 	bool IsShow() const;
+	bool& IsShadow();
 
-	/*virtual void Show();
-	virtual void Hide();*/
+	virtual void Show();
+	virtual void Hide();
 
 	virtual ~WindowConsole();
 };
